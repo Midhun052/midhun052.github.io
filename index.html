@@ -1,1 +1,117 @@
-Hello World
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Games by Midhun Murali</title>
+<meta name="description" content="Free Android games by Midhun Murali: Ninja Glow Arena, Sleepy Stack and Brain Booster Maths.">
+<meta property="og:title" content="Games by Midhun Murali">
+<meta property="og:description" content="Free Android games: Ninja Glow Arena, Sleepy Stack and Brain Booster Maths.">
+<meta property="og:image" content="https://midhun052.github.io/games/ninja-art.jpg">
+<link rel="icon" href="games/ninja-icon.png">
+<style>
+@font-face{font-family:Fredoka;font-weight:400;font-display:swap;src:url(fonts/fredoka-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Fredoka;font-weight:600;font-display:swap;src:url(fonts/fredoka-latin-600-normal.woff2) format("woff2")}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#ffc845;color:#1c2447;font:400 18px/1.5 Fredoka,"Trebuchet MS",sans-serif}
+img{display:block;max-width:100%;height:auto}
+h1,h2{margin:0;font-weight:600;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(38px,5.5vw,64px)}
+h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wrap{max-width:1200px;margin:auto}
+header,.band,footer{padding:clamp(36px,5vw,72px) max(5vw,18px)}
+header .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:32px 48px;align-items:center}
+header p{margin:14px 0 0;font-size:20px;max-width:30ch}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,28px)}
+nav a{color:inherit;text-decoration:none;font-weight:600;text-align:center;line-height:1.2}
+nav img{width:100%;border-radius:22%;margin-bottom:12px;box-shadow:0 8px 0 #d99a1e;transition:transform .15s}
+nav a:hover img{transform:translateY(-6px)}
+.ninja{background:#1e1d50;color:#fff3d9}
+.stack{background:linear-gradient(#8fcdf0,#c4eafa)}
+.maths{background:#93d38e}
+.band .wrap{position:relative;display:grid;grid-template-columns:1fr 1.4fr;gap:36px 48px;align-items:center}
+.stack .wrap{grid-template-columns:1.4fr 1fr}
+.stack .about{order:2}
+.art{border-radius:20px;margin-bottom:26px}
+.lead{font-size:21px;line-height:1.4;margin:12px 0 0}
+ul{margin:16px 0 0;padding-left:1.2em}
+li{margin:4px 0}
+.get{display:inline-block;margin-top:24px;padding:14px 28px;border-radius:999px;background:#1c2447;color:#fff;font-weight:600;font-size:20px;text-decoration:none}
+.get:hover{text-decoration:underline}
+.ninja .get{background:#ff6d3a;color:#1c1038}
+.note{margin:12px 0 0;font-size:16px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.4vw,18px)}
+.shots img{border-radius:clamp(10px,1.4vw,20px);border:3px solid #1c2447}
+.ninja .shots img{border-color:#5a57a8}
+footer{background:#1c2447;color:#fff;font-size:16px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}
+footer a{color:#fff;padding:8px 0}
+footer .more{margin-right:auto;font-weight:600}
+:focus-visible{outline:4px solid #ff6d3a;outline-offset:4px;border-radius:12px}
+.ninja :focus-visible,footer :focus-visible{outline-color:#ffc845}
+@media(max-width:820px){header .wrap,.band .wrap,.stack .wrap{grid-template-columns:1fr}.stack .about{order:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}nav img{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div><h1>Games by Midhun Murali</h1><p>Three free games for Android phones and tablets.</p></div>
+    <nav aria-label="Games"><a href="#ninja"><img src="games/ninja-icon.png" width="192" height="192" alt="">Ninja Glow Arena</a><a href="#stack"><img src="games/stack-icon.png" width="192" height="192" alt="">Sleepy Stack</a><a href="#maths"><img src="games/maths-icon.png" width="192" height="192" alt="">Brain Booster Maths</a></nav>
+  </div>
+</header>
+<main>
+<section class="band ninja" id="ninja" aria-labelledby="ninja-name">
+  <div class="wrap">
+    <div class="about">
+      <img class="art" src="games/ninja-art.jpg" width="1024" height="500" alt="">
+      <h2 id="ninja-name">Ninja Glow Arena</h2>
+      <p class="lead">Fight glowing shadows, collect ninja weapons and beat the shadow bosses.</p>
+      <ul><li>30 levels across 3 worlds</li><li>9 ninja weapons to collect and upgrade</li><li>Power cards such as fire strikes and chain lightning</li></ul>
+      <a class="get" href="https://play.google.com/store/apps/details?id=com.midhunmurali.ninjaglowarena" aria-label="Get Ninja Glow Arena on Google Play">Get it on Google Play</a>
+      <p class="note">Free, with ads</p>
+    </div>
+    <div class="shots"><img src="games/ninja-1.jpg" width="480" height="853" loading="lazy" alt="The ninja fighting glowing shadows in a courtyard"><img src="games/ninja-2.jpg" width="480" height="853" loading="lazy" alt="Choosing and using ninja weapons"><img src="games/ninja-3.jpg" width="480" height="853" loading="lazy" alt="Fighting in another of the game worlds"></div>
+  </div>
+</section>
+
+<section class="band stack" id="stack" aria-labelledby="stack-name">
+  <div class="wrap">
+    <div class="about">
+      <img class="art" src="games/stack-art.jpg" width="1024" height="500" alt="">
+      <h2 id="stack-name">Sleepy Stack</h2>
+      <p class="lead">Drop the blocks, build a wobbly tower and watch the bottom ones fall asleep.</p>
+      <ul><li>Tap anywhere to drop a block</li><li>Every block has a face and feelings</li><li>Climb from a sunny island up to the stars</li></ul>
+      <a class="get" href="https://play.google.com/store/apps/details?id=com.midhunmurali.sleepystack" aria-label="Get Sleepy Stack on Google Play">Get it on Google Play</a>
+      <p class="note">Free, no ads, works offline</p>
+    </div>
+    <div class="shots"><img src="games/stack-1.jpg" width="480" height="853" loading="lazy" alt="A tower of smiling blocks after a perfect drop"><img src="games/stack-2.jpg" width="480" height="853" loading="lazy" alt="A tower of blocks starting to wobble"><img src="games/stack-3.jpg" width="480" height="853" loading="lazy" alt="A tower of blocks reaching the night sky"></div>
+  </div>
+</section>
+
+<section class="band maths" id="maths" aria-labelledby="maths-name">
+  <div class="wrap">
+    <div class="about">
+      <img class="art" src="games/maths-art.jpg" width="1024" height="500" alt="">
+      <h2 id="maths-name">Brain Booster Maths</h2>
+      <p class="lead">Answer sums to lift your hot-air balloon from a green meadow into space.</p>
+      <ul><li>Adding, subtracting, multiplying and dividing</li><li>Race the clock, or practise with no timer</li><li>For children and adults, with a starting level for each age group</li></ul>
+      <a class="get" href="https://play.google.com/store/apps/details?id=com.midhunmurali.brainbooster" aria-label="Get Brain Booster Maths on Google Play">Get it on Google Play</a>
+      <p class="note">Free, no ads, works offline</p>
+    </div>
+    <div class="shots"><img src="games/maths-1.jpg" width="480" height="853" loading="lazy" alt="A division sum on a hot-air balloon with four answers"><img src="games/maths-2.jpg" width="480" height="853" loading="lazy" alt="Practising sums with no clock"><img src="games/maths-3.jpg" width="480" height="853" loading="lazy" alt="The balloon floating among the stars"></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="more" href="https://play.google.com/store/apps/developer?id=Midhun+Murali">All my games on Google Play</a>
+    <span>Privacy policies:</span>
+    <a href="https://midhun052.github.io/ninja-glow-arena-privacy/">Ninja Glow Arena</a>
+    <a href="https://midhun052.github.io/brain-booster-privacy/sleepy-stack.html">Sleepy Stack</a>
+    <a href="https://midhun052.github.io/brain-booster-privacy/privacy.html">Brain Booster Maths</a>
+  </div>
+</footer>
+</body>
+</html>
